@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230">
+<style>
+.t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.box{fill:#0b0c10;stroke:#2a2d36;stroke-width:1.5}
+.n{fill:#ff3131;font-size:13px;letter-spacing:2px;font-family:Consolas,Menlo,monospace}
+.l{fill:#fff;font-size:20px;font-weight:600}
+.s{fill:#8b919c;font-size:13px}
+.hl{fill:none;stroke:#ff3131;stroke-width:2;opacity:0}
+.h1{animation:h 10s infinite 0s}.h2{animation:h 10s infinite 2s}.h3{animation:h 10s infinite 4s}.h4{animation:h 10s infinite 6s}.h5{animation:h 10s infinite 8s}
+@keyframes h{0%{opacity:0}4%{opacity:1}18%{opacity:1}24%{opacity:0}100%{opacity:0}}
+</style>
+<rect width="1200" height="230" rx="16" fill="#050608"/>
+<path id="flow" d="M200 92H260M440 92H500M680 92H740M920 92H980" stroke="#2a2d36" stroke-width="2" fill="none"/>
+<path id="loop" d="M1070 140V190H110V140" stroke="#2a2d36" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M106 148L110 140L114 148" stroke="#2a2d36" stroke-width="2" fill="none"/>
+<text class="t s" x="600" y="210" text-anchor="middle">iterate · test · refine</text>
+<g class="t">
+<rect class="box" x="20" y="44" width="180" height="96" rx="10"/><rect class="hl h1" x="20" y="44" width="180" height="96" rx="10"/>
+<text class="n" x="38" y="72">01</text><text class="l" x="38" y="100">Requirements</text><text class="s" x="38" y="122">understand the system</text>
+<rect class="box" x="260" y="44" width="180" height="96" rx="10"/><rect class="hl h2" x="260" y="44" width="180" height="96" rx="10"/>
+<text class="n" x="278" y="72">02</text><text class="l" x="278" y="100">Architecture</text><text class="s" x="278" y="122">integrated HW + FW design</text>
+<rect class="box" x="500" y="44" width="180" height="96" rx="10"/><rect class="hl h3" x="500" y="44" width="180" height="96" rx="10"/>
+<text class="n" x="518" y="72">03</text><text class="l" x="518" y="100">Prototype</text><text class="s" x="518" y="122">build and bring up</text>
+<rect class="box" x="740" y="44" width="180" height="96" rx="10"/><rect class="hl h4" x="740" y="44" width="180" height="96" rx="10"/>
+<text class="n" x="758" y="72">04</text><text class="l" x="758" y="100">Validate</text><text class="s" x="758" y="122">measure performance</text>
+<rect class="box" x="980" y="44" width="180" height="96" rx="10"/><rect class="hl h5" x="980" y="44" width="180" height="96" rx="10"/>
+<text class="n" x="998" y="72">05</text><text class="l" x="998" y="100">Document</text><text class="s" x="998" y="122">record what was learned</text>
+</g>
+<circle r="5" fill="#ff3131"><animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;.25;.25;.5;.5;.75;.75;1;1" keyTimes="0;.15;.2;.35;.4;.55;.6;.75;.8;1" calcMode="linear" path="M200 92H260M440 92H500M680 92H740M920 92H980"/></circle>
+</svg>
