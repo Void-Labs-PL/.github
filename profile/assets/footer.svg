@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+<style>
+.t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.sw{animation:sw 5s ease-in-out infinite}
+@keyframes sw{0%{transform:translateX(-300px)}100%{transform:translateX(1200px)}}
+</style>
+<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#ff3131" stop-opacity="0"/><stop offset=".5" stop-color="#ff3131"/><stop offset="1" stop-color="#ff3131" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="120" rx="16" fill="#050608"/>
+<rect x="0" y="0" width="1200" height="2" fill="#1d1f26"/>
+<rect class="sw" x="0" y="0" width="300" height="2" fill="url(#lg)"/>
+<text class="t" x="600" y="58" text-anchor="middle" fill="#fff" font-size="22" font-weight="700" letter-spacing="8">VOID LABS</text>
+<text class="t" x="600" y="88" text-anchor="middle" fill="#8b919c" font-size="16" letter-spacing="1">Engineering ideas. <tspan fill="#ff3131">Building possibilities.</tspan></text>
+</svg>
