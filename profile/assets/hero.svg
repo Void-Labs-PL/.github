@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400">
+<style>
+.t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#fff}
+.m{font-family:Consolas,'SF Mono',Menlo,monospace}
+.tr{fill:none;stroke:#3a1416;stroke-width:2}
+.fade{opacity:0;animation:fi 1.2s ease-out forwards}
+.d1{animation-delay:.3s}.d2{animation-delay:.9s}.d3{animation-delay:3.4s}.d4{animation-delay:3.8s}.d5{animation-delay:4.2s}.d6{animation-delay:4.6s}.d7{animation-delay:5s}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.logo{animation:glow 4s ease-in-out infinite}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 4px #ff313155)}50%{filter:drop-shadow(0 0 16px #ff3131cc)}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.scan{animation:sc 6s linear infinite}
+@keyframes sc{from{transform:translateX(-200px)}to{transform:translateX(1400px)}}
+</style>
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1b1d24"/></pattern>
+<linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#ff3131" stop-opacity="0"/><stop offset=".5" stop-color="#ff3131" stop-opacity=".18"/><stop offset="1" stop-color="#ff3131" stop-opacity="0"/></linearGradient>
+<clipPath id="type"><rect x="470" y="200" height="50" width="0"><animate attributeName="width" from="0" to="504" begin="1.6s" dur="1.6s" fill="freeze" calcMode="discrete" values="2;22;42;62;82;102;122;142;162;182;202;222;242;262;282;302;322;342;362;382;402;422;442;462;482;502"/></rect></clipPath>
+<path id="p1" d="M0 70H140L170 40H330"/><path id="p2" d="M0 330H90L120 360H300L320 340H420"/><path id="p3" d="M1200 60H1080L1050 90H900"/><path id="p4" d="M1200 345H1110L1080 315H960L940 335H860"/>
+</defs>
+<rect width="1200" height="400" rx="16" fill="#050608"/>
+<rect width="1200" height="400" rx="16" fill="url(#g)"/>
+<rect class="scan" x="0" y="0" width="200" height="400" fill="url(#sg)"/>
+<g class="tr"><use href="#p1"/><use href="#p2"/><use href="#p3"/><use href="#p4"/></g>
+<g fill="#3a1416"><circle cx="330" cy="40" r="4"/><circle cx="420" cy="340" r="4"/><circle cx="900" cy="90" r="4"/><circle cx="860" cy="335" r="4"/></g>
+<g fill="#ff3131">
+<circle r="3.5"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+<circle r="3.5"><animateMotion dur="4s" begin="1s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+<circle r="3.5"><animateMotion dur="3.5s" begin=".5s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+<circle r="3.5"><animateMotion dur="4.5s" begin="2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+</g>
+<g class="fade d1"><image class="logo" x="150" y="98" width="240" height="201" href="data:image/png;base64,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"/></g>
+<text class="t fade d2" x="470" y="178" font-size="78" font-weight="700" letter-spacing="14">VOID LABS</text>
+<g clip-path="url(#type)"><text class="t m" x="472" y="236" font-size="30" fill="#ff3131" style="fill:#ff3131" textLength="497" lengthAdjust="spacing">From Circuits to Systems.</text></g>
+<rect class="cur" x="472" y="212" width="14" height="30" fill="#ff3131" opacity="0"><animate attributeName="x" begin="1.6s" dur="1.6s" fill="freeze" calcMode="discrete" values="474;494;514;534;554;574;594;614;634;654;674;694;714;734;754;774;794;814;834;854;874;894;914;934;954;974"/><set attributeName="opacity" to="1" begin="1.2s"/></rect>
+<g class="t m" font-size="17" style="fill:#9aa0aa">
+<text class="fade d3" x="472" y="290">EMBEDDED SYSTEMS</text>
+<text class="fade d4" x="645" y="290">· ELECTRONICS</text>
+<text class="fade d5" x="790" y="290">· FIRMWARE</text>
+<text class="fade d6" x="472" y="318">MECHATRONICS</text>
+<text class="fade d7" x="603" y="318">· MOTION CONTROL</text>
+</g>
+</svg>
