@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160">
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;text-anchor:middle}
+.h{font-family:Consolas,Menlo,monospace;font-size:12px;letter-spacing:3px;fill:#ff3131}
+.n{fill:#fff;font-size:16px;font-weight:700}.t{fill:#8b919c;font-size:10px;letter-spacing:2px;font-family:Consolas,Menlo,monospace}
+.pn{fill:#3a3d46;animation:pl 2.25s infinite}
+@keyframes pl{0%,100%{fill:#3a3d46}10%,30%{fill:#ff3131}}
+</style>
+<defs><symbol id="c" overflow="visible"><path d="M-9 12h9v6h-9zM-9 28h9v6h-9zM-9 44h9v6h-9zM96 12h9v6h-9zM96 28h9v6h-9zM96 44h9v6h-9z"/><rect width="96" height="66" rx="6" fill="#101117" stroke="#2a2d36" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="#2a2d36"/></symbol></defs>
+<rect width="1200" height="160" rx="16" fill="#050608"/>
+<text class="h" x="600" y="34">HARDWARE STACK</text>
+<use href="#c" x="19" y="58" class="pn" style="animation-delay:0s"/><text class="n" x="67" y="96">STM32</text><text class="t" x="67" y="113">MCU</text><use href="#c" x="152" y="58" class="pn" style="animation-delay:0.25s"/><text class="n" x="200" y="96">KiCad</text><text class="t" x="200" y="113">EDA</text><use href="#c" x="285" y="58" class="pn" style="animation-delay:0.5s"/><text class="n" x="333" y="96">CubeIDE</text><text class="t" x="333" y="113">IDE</text><use href="#c" x="419" y="58" class="pn" style="animation-delay:0.75s"/><text class="n" x="467" y="96">Klipper</text><text class="t" x="467" y="113">FW</text><use href="#c" x="552" y="58" class="pn" style="animation-delay:1s"/><text class="n" x="600" y="96">I²C</text><text class="t" x="600" y="113">BUS</text><use href="#c" x="685" y="58" class="pn" style="animation-delay:1.25s"/><text class="n" x="733" y="96">SPI</text><text class="t" x="733" y="113">BUS</text><use href="#c" x="819" y="58" class="pn" style="animation-delay:1.5s"/><text class="n" x="867" y="96">UART</text><text class="t" x="867" y="113">BUS</text><use href="#c" x="952" y="58" class="pn" style="animation-delay:1.75s"/><text class="n" x="1000" y="96">RS485</text><text class="t" x="1000" y="113">BUS</text><use href="#c" x="1085" y="58" class="pn" style="animation-delay:2s"/><text class="n" x="1133" y="96">USB</text><text class="t" x="1133" y="113">BUS</text>
+</svg>
