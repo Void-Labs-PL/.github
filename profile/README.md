@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Void-Labs-PL&label=ENGINEERS%20DETECTED&color=ff3131&style=for-the-badge" alt="Profile visitors">
+  <img src="https://komarev.com/ghpvc/?username=Void-Labs-PL&label=ENGINEERS%20LURKING&color=ff3131&style=for-the-badge" alt="Profile visitors">
   <img src="https://img.shields.io/badge/HARDWARE-%2B%20SOFTWARE-ff3131?style=for-the-badge&labelColor=0b0c10" alt="Hardware + Software">
   <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-ff3131?style=for-the-badge&labelColor=0b0c10" alt="Open to collaboration">
 </p>
